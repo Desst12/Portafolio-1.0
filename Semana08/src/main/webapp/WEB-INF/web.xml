@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+   version="6.0">
+   
+    <!-- Declaracion de Servlets Controladores -->
+    <servlet>
+        <servlet-name>HomeController</servlet-name>
+        <servlet-class>com.zonajava.semana08.controller.HomeController</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Ejercicio1Controller</servlet-name>
+        <servlet-class>com.zonajava.semana08.controller.Ejercicio1Controller</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Ejercicio2Controller</servlet-name>
+        <servlet-class>com.zonajava.semana08.controller.Ejercicio2Controller</servlet-class>
+    </servlet>
+
+    <!-- Mapeo de URLs -->
+    <servlet-mapping>
+        <servlet-name>HomeController</servlet-name>
+        <url-pattern>/Home</url-pattern>
+        <url-pattern>/Dashboard</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Ejercicio1Controller</servlet-name>
+        <url-pattern>/Ejercicio1</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Ejercicio2Controller</servlet-name>
+        <url-pattern>/Ejercicio2</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>
